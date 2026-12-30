@@ -22,7 +22,7 @@ dependencies = [
     "aiohttp>=3.9.1",
     "httpx>=0.25.0",
     "prometheus-fastapi-instrumentator>=6.0.0",
-    "pyarrow (>=20.0.0,<21.0.0)",
+    "pyarrow (>=20.0.0,<27.0.0)",
     "pandas (>=2.2.3,<3.0.0)"
 ]
 
